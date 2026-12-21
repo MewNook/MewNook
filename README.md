@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/00-mewnook-github-banner.svg" alt="Mewnook — Web &amp; Data Micro-Studio" width="800" />
+  <img src="./mewnook-banner.svg" alt="Mewnook — Web &amp; Data Micro-Studio" width="800" />
 </p>
 
 <h1 align="center">Mewnook — Web &amp; Data Micro-Studio</h1>
